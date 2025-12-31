@@ -178,10 +178,12 @@ footer{
 
     .hero{ 
         flex-direction: column;
+        padding: 0;
     }
 
     .hero-content {
         text-align: center;
+        margin-top: 1.5rem;
     }
 
     .hero-image {
